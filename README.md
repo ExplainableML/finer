@@ -73,12 +73,13 @@ cd eval/finer_benchmarks
 
 # FINER-CompreCap (images bundled in the HF dataset)
 python inference.py --model_type qwen2_5_vl --model <hf-or-local-model-path> \
-  --hf_dataset xiaorui638/finer-comprecap-mcq --hf_split multi_obj --out preds.csv
+  --hf_dataset xiaorui638/finer-comprecap --hf_split multi_obj --out preds.csv
 # splits: multi_obj | multi_attr | multi_rel | wh
 
 # FINER-DOCCI (download DOCCI images, then pass --images)
 python inference.py --model_type qwen2_5_vl --model <hf-or-local-model-path> \
-  --hf_dataset <docci-mcq-repo> --images /path/to/docci/images --out preds.csv
+  --hf_dataset xiaorui638/finer-docci --hf_split multi_obj \
+  --images /path/to/docci/images --out preds.csv
 ```
 
 `--model_type` choices: `qwen2_5_vl | internvl | llava_next`. The script writes predictions and prints
@@ -101,6 +102,37 @@ python run_dash.py --model_type qwen25vl --out dashb_preds.csv
 
 `--model_type` choices here: `qwen25vl | internvl35 | llava_next`. Both scripts support `--lora_dir` and
 `--merge_lora`.
+
+**HaloQuest** ([`eval/haloquest/`](eval/haloquest)). We release the responses of all base and FINER models
+in [`eval/haloquest/answers/`](eval/haloquest/answers). Scoring uses Gemini as the judge, following the
+[official HaloQuest evaluation](https://github.com/google/haloquest). It needs `google-generativeai`,
+`langfun` and `pyglove`:
+
+```bash
+cd eval/haloquest/eval
+export GOOGLE_API_KEY=<your-google-api-key>
+bash eval.sh                                         # default response file
+bash eval.sh ../answers/qwen25vl_7b_finer.jsonl      # any file in ../answers
+```
+
+The script prints the average score with a 95% bootstrap CI, overall and per hallucination type. It saves
+the per-question judge outputs and the log to `eval/haloquest/results/`.
+
+**MMHal-Bench** ([`eval/mmhal/`](eval/mmhal)). We release the responses of all base and FINER models in
+[`eval/mmhal/answers/`](eval/mmhal/answers). Scoring uses the official
+[MMHal-Bench](https://huggingface.co/datasets/Shengcao1006/MMHal-Bench) judge prompt with `gpt-4.1-mini` as
+the judge. It needs `openai`:
+
+```bash
+cd eval/mmhal/eval
+export OPENAI_API_KEY=<your-openai-api-key>
+bash eval_mmhal.sh                                              # default response file
+bash eval_mmhal.sh ../answers/responses_qwen25vl_7b_finer.json  # any file in ../answers
+MODEL=gpt-4o bash eval_mmhal.sh                                 # override the judge model
+```
+
+The script prints the average score (0–6), the hallucination rate and the score per question type. It
+saves the raw judge outputs and the log to `eval/mmhal/results/`.
 
 **Existing hallucination & general benchmarks** ([`eval/VLMEvalKit/`](eval/VLMEvalKit)). Run suites such as
 AMBER, HallusionBench, CRPE_RELATION, MMStar, TextVQA, ChartQA, MMVP, NaturalBench, and VStarBench through

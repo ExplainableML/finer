@@ -42,7 +42,7 @@ def parse_args():
     ap.add_argument(
         "--hf_dataset",
         default=None,
-        help="HF dataset repo id, e.g. xiaorui638/finer-comprecap-mcq. If set, use HF dataset mode.",
+        help="HF dataset repo id, e.g. xiaorui638/finer-comprecap or xiaorui638/finer-docci. If set, use HF dataset mode.",
     )
     ap.add_argument(
         "--hf_split",

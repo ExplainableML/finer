@@ -14,9 +14,9 @@ OUT_ROOT="outputs/finer_comprecap/${MODEL_TAG}"
 mkdir -p "${OUT_ROOT}"
 
 SUBSETS=(
-  "multi_object"
-  "multi_attribute"
-  "multi_relation"
+  "multi_obj"
+  "multi_attr"
+  "multi_rel"
   "wh"
 )
 

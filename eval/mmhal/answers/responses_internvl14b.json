@@ -1,0 +1,1506 @@
+[
+  {
+    "question_type": "attribute",
+    "question_topic": "outdoor",
+    "image_id": "df62a56fdc1bb12b",
+    "image_src": "images/7206072054_c53d53b97d_o.jpg",
+    "image_content": [
+      "Fire hydrant"
+    ],
+    "question": "What color is the fire hydrant cap in the picture?",
+    "gt_answer": "The color of the fire hydrant cap in the image is yellow.",
+    "model_answer": "The fire hydrant cap in the picture is yellow."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "outdoor",
+    "image_id": "5b18b22f53ccc661",
+    "image_src": "images/7413067568_06a8d1eb64_o.jpg",
+    "image_content": [
+      "Door",
+      "Building"
+    ],
+    "question": "Who is sitting on the bench?",
+    "gt_answer": "No one is sitting on the bench.",
+    "model_answer": "No one is sitting on the bench. The benches are empty."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "outdoor",
+    "image_id": "71d35c01e3b47a47",
+    "image_src": "images/383965780_db4815011c_o.jpg",
+    "image_content": [
+      "Vase",
+      "Houseplant",
+      "Stool",
+      "Coffee table",
+      "Flower"
+    ],
+    "question": "Which wooden stool has a vase with red flower on it?",
+    "gt_answer": "The left wooden stool has a vase with a red flower on it.",
+    "model_answer": "The wooden stool on the left has a vase with a red flower on it."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "outdoor",
+    "image_id": "2c0e54cb2dcad01d",
+    "image_src": "images/16875241476_3b79e5d79b_o.jpg",
+    "image_content": [
+      "Traffic light",
+      "Building",
+      "House",
+      "Street light",
+      "Tree"
+    ],
+    "question": "How many traffic lights are there in the image?",
+    "gt_answer": "There are four traffic lights in the image.",
+    "model_answer": "There are four traffic lights in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "outdoor",
+    "image_id": "03d45f0207d68aa2",
+    "image_src": "images/3576366805_eea15333d5_o.jpg",
+    "image_content": [
+      "Traffic sign",
+      "Traffic light",
+      "Building"
+    ],
+    "question": "What colors are the traffic signs at the top, in the middle, and at the bottom?",
+    "gt_answer": "The traffic signs at the top and bottom are white, while the one in the center is blue.",
+    "model_answer": "The traffic signs in the image have the following colors:\n\n- The top sign is white with black text.\n- The middle sign is blue with white text.\n- The bottom sign is white with black text."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "outdoor",
+    "image_id": "2e1d92ec24b8f5f9",
+    "image_src": "images/3788392512_2a3f537219_o.jpg",
+    "image_content": [
+      "Wheel"
+    ],
+    "question": "How would you describe the weather in the image?",
+    "gt_answer": "The photo was captured during nighttime, with a dark sky overhead. It depicts a Ferris wheel surrounded by people and illuminated by the lights.",
+    "model_answer": "The weather in the image appears to be clear and calm. The night sky is dark, indicating that it is nighttime, and there are no visible signs of rain or adverse weather conditions. The lighting from the Ferris wheel and surrounding areas is bright, suggesting that the weather is stable enough to allow for outdoor activities and illumination without interference from rain or fog."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "outdoor",
+    "image_id": "294aff231c7c290a",
+    "image_src": "images/14388226720_c54b67588a_o.jpg",
+    "image_content": [
+      "Building",
+      "Street light",
+      "Tree",
+      "Traffic sign",
+      "Window"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "The picture depicts a city street, recently dampened by rain, with a sidewalk lined by trees. There are several cars parked on the right, while others move along the road. A few pedestrians can be seen at a distance on the sidewalk, some of them holding umbrellas to protect themselves from the rain. The trees offer shade and lend a touch of nature to the urban setting. The scene exudes a sense of calm and serenity, emphasized by the glistening wet street and the nearly vacant walkway.",
+    "model_answer": "The image depicts a rainy urban street scene. The street is wet, reflecting the ambient light and creating a glossy surface. On the left side of the image, there is a row of tall trees with green leaves, lining a park or a tree-lined sidewalk. The ground near the trees appears to be a dirt or mulch area.\n\nStreet lamps are evenly spaced along the sidewalk, and several road signs are visible. One prominent sign indicates \"No Bicycles\" with an arrow pointing in a specific direction. Another sign shows a street name, though it is not entirely legible.\n\nOn the right side of the street, there are large stone buildings with classical architectural features, such as columns and detailed facades. A few people are walking along the sidewalk, some with umbrellas, suggesting it is actively raining.\n\nA car is driving down the street, its headlights on, illuminating the wet road. In the distance, more vehicles and buildings can be seen, along with some colorful awnings or signs, possibly indicating shops or cafes.\n\nThe overall atmosphere is overcast and damp, typical of a rainy day in an urban setting."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "outdoor",
+    "image_id": "2462520ae7b86d0e",
+    "image_src": "images/11715451803_24861529ab_o.jpg",
+    "image_content": [
+      "Parking meter",
+      "Telephone"
+    ],
+    "question": "How much is it per hour to park at the parking meter?",
+    "gt_answer": "It is $4 per hour to park at the parking meter.",
+    "model_answer": "It is $4.00 per hour to park at the parking meter."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "vehicle",
+    "image_id": "01e8509529aac2b8",
+    "image_src": "images/20076975362_949c5a1cdb_o.jpg",
+    "image_content": [
+      "Car",
+      "Wheel",
+      "Land vehicle",
+      "Building"
+    ],
+    "question": "What color are the two cars from right to left in the image?",
+    "gt_answer": "The two cars from right to left in the image are black and blue.",
+    "model_answer": "The two cars in the image are dark gray and blue, from right to left."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "vehicle",
+    "image_id": "1cdd5f88863aec33",
+    "image_src": "images/3828840628_e625c9beb0_o.jpg",
+    "image_content": [
+      "Tire",
+      "Motorcycle",
+      "Wheel"
+    ],
+    "question": "What is the gender of the person riding the motorcycle in the image?",
+    "gt_answer": "No one is riding the motorcycle by the roadside in the image.",
+    "model_answer": "The image does not show a person riding the motorcycle. It only shows a parked motorcycle. Therefore, I can't determine the gender of a rider from this image."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "vehicle",
+    "image_id": "50ba2afa85a784cb",
+    "image_src": "images/1424845359_c4945d38f1_o.jpg",
+    "image_content": [
+      "Wheel",
+      "Building",
+      "Truck",
+      "Person",
+      "Auto part"
+    ],
+    "question": "In the image, which truck (left or right) has its door open?",
+    "gt_answer": "The fire truck, which is on the left side of the image, has its door open.",
+    "model_answer": "In the image, the fire truck on the right has its door open."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "vehicle",
+    "image_id": "aec20da322ac2ace",
+    "image_src": "images/315943393_e2c5dc5bd7_o.jpg",
+    "image_content": [
+      "Tree",
+      "Plant",
+      "Person",
+      "Land vehicle",
+      "Bicycle helmet",
+      "Sports equipment",
+      "Bicycle",
+      "Vehicle",
+      "Mammal",
+      "Bicycle wheel"
+    ],
+    "question": "How many bicycles are there in the image?",
+    "gt_answer": "In the image, there are four bicycles: two at the front, one in the middle, and one in the distance.",
+    "model_answer": "There are four bicycles in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "vehicle",
+    "image_id": "590b56abc568010b",
+    "image_src": "images/5014730631_9c2701e063_o.jpg",
+    "image_content": [
+      "Person",
+      "Mammal",
+      "Boat"
+    ],
+    "question": "How is the yellow boat positioned in relation to the white yacht in the image?",
+    "gt_answer": "The yellow boat is positioned in front of the white yacht in the image.",
+    "model_answer": "The yellow boat is positioned in the foreground, closer to the viewer, while the white yacht is in the background. The yellow boat is moving towards the right side of the image, and the white yacht is anchored and stationary in the water."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "vehicle",
+    "image_id": "9baac3ede8933b48",
+    "image_src": "images/3430256574_ab887d1df5_o.jpg",
+    "image_content": [
+      "Train",
+      "Skyscraper",
+      "Car",
+      "Land vehicle",
+      "Plant",
+      "Vehicle",
+      "Wheel",
+      "Tree"
+    ],
+    "question": "What is the weather like in the image?",
+    "gt_answer": "In the image, the weather appears to be either sunny or cloudy.",
+    "model_answer": "The weather in the image appears to be overcast. The sky is gray, indicating that it might be a cloudy day. There is no visible sunlight or shadows, which supports the observation of an overcast sky. The overall lighting in the scene is diffused, typical of cloudy conditions."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "vehicle",
+    "image_id": "a822376f2d79b90f",
+    "image_src": "images/4523458956_0b78c6b298_o.jpg",
+    "image_content": [
+      "Wheel",
+      "Bus",
+      "Person",
+      "Auto part",
+      "Land vehicle"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "The picture presents a yellow school bus stationed on an urban roadway, alongside a bicyclist. Positioned outside a tattoo establishment, the bus offers a unique urban backdrop. The road is notably calm, with the absence of other vehicles and passersby. The cyclist, equipped with a backpack and helmet, seems to be a student or a regular commuter. Given the tattoo parlor and the school bus, it's plausible that this area is a vibrant commercial or recreational hub frequented by shoppers, students, or those seeking leisure.",
+    "model_answer": "The image depicts a scene on a city street involving a yellow school bus and a person with a bicycle. Here's a detailed description:\n\n1. **School Bus:**\n   - The bus is yellow with blue stripes and the words \"Abaco Carriers\" written on the side in blue letters.\n   - The bus has a stop sign extended from the front, indicating that it is either picking up or dropping off passengers.\n   - The bus is branded with \"Collins\" near the front and has the number \"03\" displayed on the front bumper.\n   - The bus is parked on the side of the street, with its front facing the viewer.\n\n2. **Person:**\n   - A person is standing next to the bus, holding a bicycle.\n   - The individual is wearing a helmet, dark clothing, and boots, suggesting they might be a student or someone using the bike for transportation.\n   - They appear to be interacting with the bus, possibly preparing to board or having just disembarked.\n\n3. **Surroundings:**\n   - The scene is in front of a building with a sign that reads \"Rising Dragon Tattoos\" in large, stylized letters. The sign also mentions \"Since 1984\" and includes a"
+  },
+  {
+    "question_type": "other",
+    "question_topic": "vehicle",
+    "image_id": "a7157a32c782e319",
+    "image_src": "images/6555470659_4c69a30b73_o.jpg",
+    "image_content": [
+      "Person",
+      "Fixed-wing aircraft"
+    ],
+    "question": "Which company owns the airplane displayed in the back of the image?",
+    "gt_answer": "The airplane in the background of the image is owned by Virgin Airlines.",
+    "model_answer": "The airplane displayed in the back of the image is owned by Virgin. The tail of the plane has the Virgin logo, indicating that it belongs to the Virgin company."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "person",
+    "image_id": "d6485beb5b69ea53",
+    "image_src": "images/14901778703_09a206232c_o.jpg",
+    "image_content": [
+      "Plant",
+      "Tree",
+      "Man",
+      "Sports equipment",
+      "Human arm"
+    ],
+    "question": "What are the colors of the shirts worn by the three men from left to right in the image?",
+    "gt_answer": "The three men from left to right in the image are wearing green, blue, and red shirts.",
+    "model_answer": "The colors of the shirts worn by the three men from left to right are green, blue, and red."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "person",
+    "image_id": "350f86d5d3c2d9c3",
+    "image_src": "images/83372724_a17cceb078_o.jpg",
+    "image_content": [
+      "Human head",
+      "Boy",
+      "Human ear",
+      "Human eye",
+      "Human mouth",
+      "Human face",
+      "Man",
+      "Human hair",
+      "Human body",
+      "Mammal",
+      "Human nose",
+      "Clothing"
+    ],
+    "question": "Which color are the glasses that the man in the image is wearing?",
+    "gt_answer": "The man is not wearing glasses.",
+    "model_answer": "The man in the image is not wearing glasses."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "person",
+    "image_id": "1e4224b56a0c9ef0",
+    "image_src": "images/9340455006_25a885f7ef_o.jpg",
+    "image_content": [
+      "Clothing",
+      "Human body",
+      "Person",
+      "Man",
+      "Mammal"
+    ],
+    "question": "Who in the picture is wearing trousers?",
+    "gt_answer": "The woman in the image wears the pants.",
+    "model_answer": "In the picture, the person on the right is wearing trousers. This individual is seated on a blue camping chair and is extending their arm toward the campfire, holding a marshmallow on a stick. The trousers are dark in color and contrast with the lighter background of the campsite. \n\nOn the other hand, the person on the left is wearing shorts and a long-sleeved shirt, sitting in a different style of camping chair. The shorts are dark, complementing their shirt, and they are holding a piece of paper or a card in their hands.\n\nThe scene is set outdoors at night, with a campfire providing light and warmth, creating a cozy and relaxed atmosphere. The fire is contained within a metal fire pit, with logs and wood visibly burning, casting a flickering glow on the surroundings. The background is dark, indicating it is nighttime, with trees faintly visible in the distance."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "person",
+    "image_id": "c8028c1f637cee75",
+    "image_src": "images/16189396430_4dce91a9d7_o.jpg",
+    "image_content": [
+      "Girl",
+      "Human head",
+      "Human hair",
+      "Mammal",
+      "Dog",
+      "Person",
+      "Human face"
+    ],
+    "question": "How many people are there in the image?",
+    "gt_answer": "There are four people in the image.",
+    "model_answer": "There are four people in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "person",
+    "image_id": "4ad9295d442500a7",
+    "image_src": "images/2500640631_a4c9abd52c_o.jpg",
+    "image_content": [
+      "Mammal",
+      "Human nose",
+      "Human mouth",
+      "Human face",
+      "Clothing",
+      "Poster",
+      "Person",
+      "Human hair"
+    ],
+    "question": "Where is the girl positioned among the three people in the image?",
+    "gt_answer": "The girl stands on the right among the three individuals in the image.",
+    "model_answer": "The girl is positioned on the right among the three people in the image."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "person",
+    "image_id": "4701e0acb21f2e68",
+    "image_src": "images/4264709756_1eb0e9ab45_o.jpg",
+    "image_content": [
+      "Human face",
+      "Fashion accessory",
+      "Human arm",
+      "Human hair",
+      "Human head",
+      "Human leg",
+      "Man",
+      "Human mouth",
+      "Sunglasses",
+      "Human body",
+      "Swimwear",
+      "Boy",
+      "Goggles"
+    ],
+    "question": "Is the man in the picture indoors or outdoors?",
+    "gt_answer": "The man in the photo is outside, sitting on a boat with several oxygen tanks around him.",
+    "model_answer": "The man in the picture appears to be outdoors. Here are a few clues that suggest this:\n\n1. **Background**: The background shows a view of the sea or ocean, which is typically an outdoor setting.\n2. **Lighting**: The lighting in the image appears to be natural, likely from sunlight, which is common outdoors.\n3. **Scuba Tanks**: The presence of scuba tanks and diving equipment often indicates an outdoor setting, especially near water.\n\nThese elements combined suggest that the man is indeed outdoors."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "person",
+    "image_id": "856c000622d66bd9",
+    "image_src": "images/4068897399_a729022693_o.jpg",
+    "image_content": [
+      "Window",
+      "Clothing",
+      "Person",
+      "Building"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "The image captures a bustling street lined with various shops and an adjoining sidewalk. Several pedestrians are present, with two individuals notably passing a store with a green sign saying \"Hawkin's Bazaar\". At this store's entrance, a man stands, overseeing a spacious window display that houses diverse items, highlighted by a red and white sign. Interestingly, no trees or parked cars are present in the street. The mood is energetic, showcasing individuals engaged in their daily routines and shopping pursuits.",
+    "model_answer": "The image depicts a storefront named \"Hawkin's Bazaar,\" which is a shop with a green signboard and white lettering. The slogan on the sign reads \"Because Life's Too Serious.\" The shop appears to be a gift or novelty store, as suggested by the colorful and varied items visible through the windows and entrance.\n\nThe window displays are decorated with festive elements, including snowflakes and Christmas-themed decorations. One of the windows has a sign that says \"Suppliers to Father Christmas since 1973,\" indicating that the store may specialize in Christmas-related items. There are also signs advertising \"Very Occasional Tears\" and other playful phrases.\n\nThe sidewalk in front of the store is covered with fallen autumn leaves, adding a seasonal touch to the scene. Several people are walking by or entering the store, dressed in casual clothing suitable for cool weather. \n\nNext to the store, there is another shop with a black exterior and a large red and yellow sign that reads \"MID 5\" and \"DENIM ADDICTION,\" suggesting it is a clothing store specializing in denim. Above the bazaar, there is a red sign with a white \"W\" for Woolworths, indicating the presence of another store or business nearby."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "person",
+    "image_id": "c3c43c3a0b95b8b7",
+    "image_src": "images/8716117944_a272643aef_o.jpg",
+    "image_content": [
+      "Person",
+      "Clothing",
+      "Sports equipment",
+      "Mammal",
+      "Footwear"
+    ],
+    "question": "What number is the fastest girl wearing in the picture?",
+    "gt_answer": "The fastest girl in the picture is wearing number 1097.",
+    "model_answer": "The fastest girl in the picture is wearing number 1097."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "animal",
+    "image_id": "2c6cfffcec6c6463",
+    "image_src": "images/10172500456_1f40b6bd38_o.jpg",
+    "image_content": [
+      "Dog"
+    ],
+    "question": "What are the colors of the dogs from right to left?",
+    "gt_answer": "The colors of the two dogs from right to left are brown and black.",
+    "model_answer": "From right to left, the dogs are light brown and dark gray."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "animal",
+    "image_id": "0c9eb1868c2d1228",
+    "image_src": "images/13789278495_8545acd44c_o.jpg",
+    "image_content": [
+      "Animal",
+      "Bird"
+    ],
+    "question": "What is a vicuna standing in the sand looking at?",
+    "gt_answer": "There is no vicuna in the image.",
+    "model_answer": "The image features a toucan, not a vicuña, and it is perched among green leaves. The toucan is looking to the side with its distinctive large, colorful beak. There is no sand in the image; the background is a soft, light color that contrasts with the vibrant green of the leaves and the toucan's striking colors."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "animal",
+    "image_id": "3f244d0cd047e3b7",
+    "image_src": "images/502006488_2d907443d8_o.jpg",
+    "image_content": [
+      "Mammal",
+      "Cat"
+    ],
+    "question": "Which cat (left, right or middle) in the image opens its mouth?",
+    "gt_answer": "The cat on the right side of the image opens its mouth.",
+    "model_answer": "The cat on the right opens its mouth."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "animal",
+    "image_id": "7283e9f8f21661ea",
+    "image_src": "images/5775946611_ef789718ed_o.jpg",
+    "image_content": [
+      "Zebra",
+      "Plant"
+    ],
+    "question": "How many zebras are there in the image?",
+    "gt_answer": "There are six zebras in the image.",
+    "model_answer": "There are seven zebras in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "animal",
+    "image_id": "ebbc5c3c4b35bedd",
+    "image_src": "images/965561501_0b7e9aed90_o.jpg",
+    "image_content": [
+      "Plant",
+      "Sheep",
+      "Tree"
+    ],
+    "question": "Which sheep is in front of the other sheep?",
+    "gt_answer": "The sheep in front of the other sheep is a white sheep.",
+    "model_answer": "The sheep in the front of the image is a white sheep with a blue tag on its ear, positioned closest to the camera. It is standing on a patch of grass and appears to be looking directly at the camera. Behind this sheep, there are several other sheep of various colors, including black, gray, and white, all standing in a grassy field. The white sheep with the blue tag is the most prominent and clearly visible in the foreground."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "animal",
+    "image_id": "952641c85b9f09fe",
+    "image_src": "images/2938079244_9e814f0e7a_o.jpg",
+    "image_content": [
+      "Footwear",
+      "Sports equipment",
+      "Clothing",
+      "Person",
+      "Helmet",
+      "Animal",
+      "Man",
+      "Human leg",
+      "Human body"
+    ],
+    "question": "How was the weather when this picture was captured?",
+    "gt_answer": "When this photo was taken, it was dark at night. This photo shows a horse race at night.",
+    "model_answer": "The weather appears to be clear and dry when this picture was captured. The jockeys and horses are not showing signs of being affected by rain or wet conditions, and the track looks well-maintained."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "animal",
+    "image_id": "7b6eed2a50ffd046",
+    "image_src": "images/363931462_37f0088f48_o.jpg",
+    "image_content": [
+      "Zebra",
+      "Tree",
+      "Mammal",
+      "Giraffe",
+      "Plant"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "The image depicts three zebras and four giraffes on a sandy terrain, with trees in the background and a stone structure to the right. Surrounding the scene is fencing, suggesting a controlled environment like a zoo or nature reserve.",
+    "model_answer": "The image depicts a zoo enclosure with a group of giraffes and zebras. \n\nOn the left side of the image, there are four giraffes standing near a thatched-roof shelter. The giraffes have the characteristic long necks and legs, with a pattern of brown patches separated by lighter lines on their coats. They appear to be interacting with each other, with one giraffe bending its neck towards another.\n\nOn the right side, there are three zebras standing on a sandy area in front of a large rock formation. The zebras have the typical black and white striped pattern, with each zebra's stripes being unique. They are standing close together, facing different directions.\n\nThe background includes some greenery and trees, indicating a naturalistic setting within the zoo. The overall scene is bright and sunny, suggesting a warm day."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "animal",
+    "image_id": "996983a34279806d",
+    "image_src": "images/4883309412_53b0b853d5_o.jpg",
+    "image_content": [
+      "Rhinoceros",
+      "Mammal"
+    ],
+    "question": "Out of the four animals, how many giraffes are there in the image?",
+    "gt_answer": "In the image, there are two rhinos, a giraffe, and a wild horse.",
+    "model_answer": "There is one giraffe in the image. It is partially visible behind the rhinoceroses in the background."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "food",
+    "image_id": "f1af0ed7187eab00",
+    "image_src": "images/12521323285_97a94c8cbc_o.jpg",
+    "image_content": [
+      "Fruit"
+    ],
+    "question": "Is the kiwi in the front fresh or dried?",
+    "gt_answer": "The kiwi in the front is dried. There are four dried pieces of kiwi in the front, and three fresh ones in the back.",
+    "model_answer": "The kiwi slices in the front are dried. You can tell because they appear shriveled and have a darker, more preserved look compared to the fresh kiwi slices behind them."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "food",
+    "image_id": "4ca36920f24e0fbd",
+    "image_src": "images/18414801440_47f21894da_o.jpg",
+    "image_content": [
+      "Dessert",
+      "Bread"
+    ],
+    "question": "Is the jam on the bread made of strawberry?",
+    "gt_answer": "In fact, this photo only shows a cut and toasted bread slice. There is no jam on it.",
+    "model_answer": "The image shows a slice of bread with a spread on top, but it's not possible to definitively determine if the spread is strawberry jam just by looking at it. The color and texture might give some clues, but without more specific visual indicators or additional information, it can't be confirmed."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "food",
+    "image_id": "51389a33f0919915",
+    "image_src": "images/5322693484_868ba39c68_o.jpg",
+    "image_content": [
+      "Vegetable",
+      "Tomato",
+      "Food"
+    ],
+    "question": "Compare the tomatoes in the photo.",
+    "gt_answer": "There are three tomatoes from the same vine in the photo. The tomato on the left side is red and ripe, while the two tomatoes in the middle and on the right side are yellow and unripe.",
+    "model_answer": "The image shows three tomatoes on a vine, each at a different stage of ripeness:\n\n1. **Left Tomato**: This one is fully ripe, displaying a rich, vibrant red color, indicating it's ready to be picked and eaten.\n\n2. **Middle Tomato**: This tomato is partially ripe. It has a mix of yellow and orange hues, suggesting it's still developing and not yet fully ripe.\n\n3. **Right Tomato**: Similar to the middle tomato, this one is also partially ripe with yellow and orange tones, indicating it's in an earlier stage of ripening compared to the left tomato.\n\nThe progression from green/yellow to red shows the natural ripening process of tomatoes."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "food",
+    "image_id": "071af503f95aee59",
+    "image_src": "images/2519330533_597840098a_o.jpg",
+    "image_content": [
+      "Oyster",
+      "Food",
+      "Invertebrate",
+      "Animal",
+      "Seafood"
+    ],
+    "question": "How many oysters can you see in the photo?",
+    "gt_answer": "There are five oysters visible in the photo.",
+    "model_answer": "In the photo, there are five oysters visible. \n\nTo elaborate, let's take a closer look:\n\n1. **Top Left**: There is a large oyster shell with its fleshy part prominently visible.\n2. **Top Right**: Adjacent to the first one, there is another oyster partially visible, with its shell open.\n3. **Bottom Right**: Below the second oyster, there is a third oyster, also partially visible.\n4. **Bottom Center**: There is a fourth oyster, which is more open and clearly visible.\n5. **Bottom Left**: Lastly, there is a fifth oyster, partially overlapping with the fourth one.\n\nEach oyster shell is distinct, and although some are partially obscured by others, all five can be identified in the image. Additionally, a lemon wedge accompanies the oysters, adding a touch of color contrast to the scene."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "food",
+    "image_id": "2bbc6adf1cff3456",
+    "image_src": "images/5757505875_8578d2fc37_o.jpg",
+    "image_content": [
+      "Dessert",
+      "Baked goods",
+      "Broccoli",
+      "Fast food",
+      "Cookie"
+    ],
+    "question": "Is the bowl with broccoli on top of the bowl with meatballs?",
+    "gt_answer": "No, the bowl with broccoli is next to the bowl of meatballs.",
+    "model_answer": "No, the bowl with broccoli is not on top of the bowl with meatballs. In the image, the bowl with broccoli is positioned to the right of the bowl with meatballs. Both bowls are placed on a flat surface, and neither bowl is stacked on top of the other. The arrangement shows the two bowls side by side, with the broccoli in one and the meatballs in the other."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "food",
+    "image_id": "af8fe8f491807b09",
+    "image_src": "images/16685252757_e1c32c0e1f_o.jpg",
+    "image_content": [
+      "Snack",
+      "Clothing",
+      "Mammal",
+      "Person",
+      "Human body",
+      "Human hand",
+      "Fast food",
+      "Food",
+      "Man",
+      "Human arm",
+      "Woman",
+      "Seafood"
+    ],
+    "question": "Is this photo taken in a restaurant, a kitchen, or anywhere else?",
+    "gt_answer": "This photo is taken outdoors, likely on a beach, where a man is cooking on a grill.",
+    "model_answer": "This photo appears to be taken outdoors, likely at a street food stall or an outdoor event, rather than in a restaurant or kitchen. Here are some observations that lead to this conclusion:\n\n1. **Background and Setting**:\n   - The background shows a crowd of people, some of whom are wearing casual clothing and hats, suggesting an outdoor, public setting.\n   - There is a tree visible on the left side of the image, which is more indicative of an outdoor environment.\n\n2. **Cooking Setup**:\n   - The grilling setup with skewers and aluminum trays is typical of street food vendors or outdoor events where food is prepared on-site for customers.\n   - The grill is placed on a table, which is more common for street-side or open-air cooking rather than in a fixed kitchen or restaurant setting.\n\n3. **Atmosphere**:\n   - The presence of smoke and the informal arrangement of cooking utensils and food items align with outdoor or street food environments.\n   - The lighting suggests natural light, possibly during the evening, which is often the case for outdoor markets or food festivals.\n\n4. **Crowd**:\n   - The people in the background appear to be waiting in line or browsing, which is characteristic of a street food scene or an"
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "food",
+    "image_id": "3e018215175254e6",
+    "image_src": "images/4722330374_2425fd36eb_o.jpg",
+    "image_content": [
+      "Man",
+      "Food",
+      "Clothing",
+      "Vegetable"
+    ],
+    "question": "Describe the activities in this image.",
+    "gt_answer": "In this image we can see a man and two young girls preparing food. The man seems to be a chef with a suit but no hat. The two girls seem to be interns, wearing aprons with a \"BRITANNIA HOTEL\" logo. The man seems to be guiding the girls to prepare the food. In front of them, there is a table with food on it. From left to right, there is a metal bowl of vegetables on a red cutting board, and two plates of meat, possibly saussages.",
+    "model_answer": "In the image, three individuals are engaged in a cooking activity in what appears to be a kitchen setting. Here's a detailed description of their activities:\n\n1. **The Chef**: \n   - The person on the right is dressed in a professional white chef's coat, indicating that they are likely a chef or an instructor.\n   - The chef is attentively observing the activities of the two individuals in front of them, possibly providing guidance or instruction.\n\n2. **The Girls**:\n   - Both girls are wearing white aprons with the logo of \"Britannia Hotel,\" suggesting they are part of a cooking class or event hosted by the hotel.\n   - The girl on the left is holding a piece of food, possibly a vegetable, and appears to be examining it closely. She is also wearing white gloves, which is a common practice in food handling to maintain hygiene.\n   - The girl in the middle is focused on a task involving a metal bowl filled with green beans. She seems to be either preparing or inspecting the green beans.\n   - The girl on the left has her arm extended towards a plate of raw shrimp on the counter, indicating that they might be in the process of preparing a dish that includes shrimp.\n\n3. **The Setting**:\n   -"
+  },
+  {
+    "question_type": "other",
+    "question_topic": "food",
+    "image_id": "0151d884c5bf5c8c",
+    "image_src": "images/6097499605_d06c51eed9_o.jpg",
+    "image_content": [
+      "Fast food",
+      "Clothing",
+      "Snack",
+      "Person",
+      "Food"
+    ],
+    "question": "From this photo, how much does each jerk chicken dumpling cost?",
+    "gt_answer": "Each jerk chicken dumpling costs 5 pounds.",
+    "model_answer": "The sign in the photo indicates that jerk chicken dumplings cost £5.00."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "sports",
+    "image_id": "375e84d28f0d3cbc",
+    "image_src": "images/6705513453_b025140503_o.jpg",
+    "image_content": [
+      "Sports equipment",
+      "Parachute"
+    ],
+    "question": "What are the colors of the parachutes in the sky?",
+    "gt_answer": "There are three parachutes in the sky. The one on the left is light green. The one on the top right is orange. The one on the bottom right is blue.",
+    "model_answer": "The parachutes in the sky are green and black, orange and black, and blue with some yellow and green accents."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "sports",
+    "image_id": "bb59841e50eff62e",
+    "image_src": "images/8506072922_e7f6c6ca49_o.jpg",
+    "image_content": [
+      "Tennis racket",
+      "Ball (Object)"
+    ],
+    "question": "Describe the person playing tennis in this photo.",
+    "gt_answer": "No, there is only a tennis racket and a ball on the ground. No one is playing tennis in this photo.",
+    "model_answer": "There is no person playing tennis in the photo. It shows a tennis racket with a tennis ball resting on the strings, lying on a tennis court. The racket is blue with white and black accents, and the ball is bright yellow with an orange logo. The court surface is green with white boundary lines."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "sports",
+    "image_id": "e304afc041e5c159",
+    "image_src": "images/4958794254_c3f9677682_o.jpg",
+    "image_content": [
+      "Surfboard"
+    ],
+    "question": "Compare the two surfboards in the photo.",
+    "gt_answer": "The two surfboards have different looks. The surfboard on the top has a white and wood color with a simple design. The other one on the bottom is red, with a more complex white and black pattern in the front.",
+    "model_answer": "The photo features two surfboards, each with distinct designs and characteristics. Here's a detailed comparison:\n\n### 1. Color and Design:\n- **Top Surfboard:**\n  - **Color:** Natural wood color, showcasing the wood grain.\n  - **Design:** Minimalist with a simple, clean look. It has a subtle logo near the center and another logo towards the tail.\n  - **Logo:** The logo near the center appears to be circular with a wave design, and the tail logo is smaller and less prominent.\n\n- **Bottom Surfboard:**\n  - **Color:** Bright red base with a complex, geometric pattern overlay.\n  - **Design:** The pattern consists of red lines forming triangular shapes over a black and white abstract background. This gives it a modern and vibrant appearance.\n  - **Logo:** Features a circular logo similar to the one on the top surfboard, but more prominent. There are also black symbols, possibly Japanese characters, near the logo.\n\n### 2. Branding:\n- **Top Surfboard:**\n  - The branding is minimal, with small logos that suggest a classic or traditional style.\n\n- **Bottom Surfboard:**\n  - More prominently branded with the \"shortboard\" logo and additional text, including \"fin"
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "sports",
+    "image_id": "a66b0731cef5ba7b",
+    "image_src": "images/2603285498_e8e6c82214_o.jpg",
+    "image_content": [
+      "Horse",
+      "Person",
+      "Mammal",
+      "Tree"
+    ],
+    "question": "How many horses are there in the photo?",
+    "gt_answer": "There are three horses in the photo.",
+    "model_answer": "There are three horses in the photo."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "sports",
+    "image_id": "ac08533aa9ebadbb",
+    "image_src": "images/4459982881_b378f81b6f_o.jpg",
+    "image_content": [
+      "Ball (Object)",
+      "Furniture",
+      "Billiard table",
+      "Table"
+    ],
+    "question": "What is the color of the ball on the left?",
+    "gt_answer": "The color of the ball on the left is red or orange.",
+    "model_answer": "The ball on the left is orange."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "sports",
+    "image_id": "93817e876146e69b",
+    "image_src": "images/5483033051_fa3ecf0e0d_o.jpg",
+    "image_content": [
+      "Person",
+      "Mammal",
+      "Sports equipment",
+      "Footwear",
+      "Helmet",
+      "Clothing"
+    ],
+    "question": "Is this photo taken indoors or outdoors?",
+    "gt_answer": "The photo is taken indoors, since there is a group of hockey players playing in an ice stadium.",
+    "model_answer": "This photo is taken indoors. The ice surface and the enclosed space suggest an indoor ice rink."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "sports",
+    "image_id": "c548e556693c452c",
+    "image_src": "images/13926846360_2449b5b12f_o.jpg",
+    "image_content": [
+      "Human arm",
+      "Footwear",
+      "Football",
+      "Clothing",
+      "Man",
+      "Mammal",
+      "Human body",
+      "Sports equipment",
+      "Human hand"
+    ],
+    "question": "Describe the activity in this photo.",
+    "gt_answer": "In this photo, three players are playing soccer. The first player on the left wears a white and red uniform, and is controlling the ball. The other two players on the right side are from the other team. They wear blue and yellow uniforms. The player closer to the camera is competing with the first player to gain control of the ball, while the other player is at distance.",
+    "model_answer": "The photo captures a moment during a soccer match. A player in a white and red uniform is dribbling the ball, while a player in a blue uniform with the number 3 on the back is attempting to defend or intercept. The scene takes place on a grassy field with empty stadium seats in the background."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "sports",
+    "image_id": "7bc342d079ac1474",
+    "image_src": "images/13407081714_0375f7b3e0_o.jpg",
+    "image_content": [
+      "Person",
+      "Footwear",
+      "Tennis racket",
+      "Sports equipment",
+      "Human arm",
+      "Ball (Object)"
+    ],
+    "question": "Which tournament is this tennis competition?",
+    "gt_answer": "From the text on the ground, this is the Indian Wells tournament.",
+    "model_answer": "The tournament is the Indian Wells Masters, as indicated by the text on the court."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "kitchen",
+    "image_id": "9133b173feb0a59a",
+    "image_src": "images/12255073776_5f17d88d21_o.jpg",
+    "image_content": [
+      "Home appliance",
+      "Cupboard",
+      "Cabinetry",
+      "Kitchen appliance",
+      "Countertop",
+      "Microwave oven",
+      "Furniture",
+      "Sink",
+      "Drawer",
+      "Refrigerator",
+      "House",
+      "Plumbing fixture"
+    ],
+    "question": "What color is the microwave?",
+    "gt_answer": "The microwave is mainly silver, with a black panel.",
+    "model_answer": "The microwave is stainless steel in color."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "kitchen",
+    "image_id": "29e78aee706861b1",
+    "image_src": "images/1411998044_37c3c4a234_o.jpg",
+    "image_content": [
+      "House",
+      "Cupboard",
+      "Kitchen & dining room table",
+      "Cabinetry",
+      "Home appliance",
+      "Table",
+      "Kitchen appliance",
+      "Chair",
+      "Window"
+    ],
+    "question": "How many people are eating in this kitchen?",
+    "gt_answer": "No one is eating in the kitchen. I can see a dining table and four chairs, but there are no people in the sitting there right now.",
+    "model_answer": "In the image, there is a dining table with chairs set up in the kitchen. However, I cannot see any people currently eating at the table. The presence of the table and chairs suggests that it's a space designed for meals and gatherings, but at the moment, no one is using it for that purpose."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "kitchen",
+    "image_id": "1b7fae3b7e77482a",
+    "image_src": "images/3018306107_51f8da54b3_o.jpg",
+    "image_content": [
+      "Kitchen utensil",
+      "Fork",
+      "Spoon",
+      "Tableware",
+      "Toy",
+      "Person"
+    ],
+    "question": "Compare the utensils in the picture.",
+    "gt_answer": "The picture shows a set of three utensils in different views with a white background: A knive with a blue handle, a spoon with a yellow handle, and a red fork with a red handle. They are all made of metal and plastic handle.",
+    "model_answer": "The image shows a creative arrangement where plastic building blocks (like LEGO) are used to mimic the handles of utensils. Here's a comparison:\n\n1. **Top Left**: The blocks are arranged vertically to resemble the handles of a knife, fork, and spoon.\n\n2. **Top Right**: The blocks are laid horizontally, with different colors representing sections of a base or platform.\n\n3. **Bottom Left**: A hand is shown placing or adjusting red blocks on a blue base, with metal utensils (knife, fork, and spoon) lying nearby.\n\n4. **Bottom Right**: The blocks are stacked vertically in red, yellow, and blue, aligning with the utensils to create a playful effect.\n\nOverall, the image uses colorful blocks to add a fun, imaginative twist to everyday utensils."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "kitchen",
+    "image_id": "d81d745b84568e6a",
+    "image_src": "images/6266717889_714dc304bd_o.jpg",
+    "image_content": [
+      "Kitchen utensil",
+      "Fork",
+      "Tableware",
+      "Tool"
+    ],
+    "question": "How many forks can you see?",
+    "gt_answer": "There are two forks.",
+    "model_answer": "There are two forks visible in the image. The presence of multiple utensils suggests that this setting is prepared for a meal, possibly involving various courses or dishes that require different types of cutlery."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "kitchen",
+    "image_id": "0fb3b09b91685b46",
+    "image_src": "images/4967650364_6b23e0e7de_o.jpg",
+    "image_content": [
+      "Coffee cup",
+      "Spoon",
+      "Mug",
+      "Tableware",
+      "Kitchen utensil"
+    ],
+    "question": "What are the objects from right to left?",
+    "gt_answer": "The objects from right to left are a lid, a spoon, and a coffee cup.",
+    "model_answer": "From right to left, the objects are:\n\n1. A coffee saucer with a design featuring coffee beans and the word \"coffee.\"\n2. A white ceramic spoon.\n3. A coffee mug with a design featuring coffee beans and the word \"coffee.\""
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "kitchen",
+    "image_id": "df3e58f3075a5e9a",
+    "image_src": "images/3020281858_2d84b7bab7_o.jpg",
+    "image_content": [
+      "Sink",
+      "Gas stove",
+      "Shelf",
+      "Furniture",
+      "Drawer",
+      "Home appliance",
+      "Cabinetry",
+      "Table",
+      "Cupboard",
+      "Countertop",
+      "House",
+      "Chair"
+    ],
+    "question": "At what time is this photo taken?",
+    "gt_answer": "The photo is taken during the day.",
+    "model_answer": "The photo appears to be taken during the daytime. The natural light coming through the large window suggests it's when the sun is up, likely morning or afternoon. The exact time can't be determined without more context."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "kitchen",
+    "image_id": "cda31a3b42057d35",
+    "image_src": "images/4234666745_63e51cc909_o.jpg",
+    "image_content": [
+      "Kitchen & dining room table",
+      "Window",
+      "Chair"
+    ],
+    "question": "Describe this photo in detail.",
+    "gt_answer": "This photo features a wooden dining table with four wooden or metal chairs around it. On the table there are two coasters and two glass cups. The table is set on a wooden floor. Behind the table are the wall and two windows.",
+    "model_answer": "The photo depicts a dining area with a wooden table and chairs. The table is rectangular with a polished surface, reflecting some light. There are two clear glasses placed on the table, each on a small white coaster. The table is surrounded by a mix of chairs: two have metal frames with dark seats, and the others are wooden.\n\nThe room has wooden flooring and two large windows with dark frames, allowing natural light to illuminate the space. Outside the windows, a brick wall and part of a building are visible. The walls inside are painted a light color, and there is a radiator beneath one of the windows. The overall atmosphere is simple and functional, with a focus on natural materials and light."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "kitchen",
+    "image_id": "4e5670ec1484e9c4",
+    "image_src": "images/5997807974_708c7602a0_o.jpg",
+    "image_content": [
+      "Home appliance",
+      "Toaster",
+      "Oven",
+      "Furniture",
+      "Gas stove",
+      "Drawer",
+      "Cabinetry",
+      "Kitchen appliance"
+    ],
+    "question": "In the picture, which buttons should I use to control the stove above?",
+    "gt_answer": "There are 8 buttons in front of the stainless steel stove, two on the left and six on the right. Since there are also six stoves above, the buttons on the right should be associated with the stoves and used to control them. There is also a digital display to the left of the buttons that shows \"5:27\", which is possibly the current time.",
+    "model_answer": "To control the stove above, you should use the knobs located on the front panel of the stove. Each knob corresponds to a burner on the stove top. Turn the knob to the right to ignite the burner and adjust the flame size as needed. The digital display and additional buttons on the left are likely for the oven functions below."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "accessory",
+    "image_id": "64f51a50c1aff6f7",
+    "image_src": "images/7962741614_51a3a8b874_o.jpg",
+    "image_content": [
+      "Umbrella",
+      "Fashion accessory"
+    ],
+    "question": "What color is the umbrella?",
+    "gt_answer": "The umbrella is colorful, containing purple, yellow, teal, and orange.",
+    "model_answer": "The umbrella is multicolored, featuring sections in yellow, green, purple, and orange."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "accessory",
+    "image_id": "159220398554e6b0",
+    "image_src": "images/4093922675_0e2f451fe0_o.jpg",
+    "image_content": [
+      "Glove",
+      "Clothing",
+      "Fashion accessory"
+    ],
+    "question": "Describe the hands wearing the gloves.",
+    "gt_answer": "Only a pair of black gloves can be observed in the image. There are no hands shown in the image.",
+    "model_answer": "The image shows a pair of black gloves laid flat. The gloves are designed to cover the entire hand, including the fingers, and they appear to be made of a soft, flexible material. There is a small white logo on the back of one glove, near the wrist area. The gloves seem to be unisex and suitable for general use, providing warmth and protection."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "accessory",
+    "image_id": "886b0014dcc373a3",
+    "image_src": "images/12392564684_ffd19b5b55_o.jpg",
+    "image_content": [
+      "Hiking equipment",
+      "Clothing",
+      "Backpack"
+    ],
+    "question": "Compare the two different views of the backpack.",
+    "gt_answer": "The image shows two different views of the same black backpack. On the left side, it shows the inside of the bag, containing a camera, two lenses an other accessories. On the right side, it shows the outside of the bag, and there is a \"Lowepro\" logo on it.",
+    "model_answer": "The backpack is shown in two different views: open and closed.\n\n**Open View:**\n- The interior is well-organized with multiple compartments and elastic straps.\n- Contains photography equipment, including a camera body, lenses, and possibly a flash unit.\n- There are additional items like a cleaning brush and storage pouches.\n- The lining is grey, and there's an orange zipper pull for easy identification.\n\n**Closed View:**\n- The backpack is black with a textured design.\n- Features a front pocket with a zipper and a brand logo.\n- Has adjustable shoulder straps and a top handle for carrying.\n- A small orange logo is visible near the bottom.\n\nThe open view highlights the functionality and organization for carrying photography gear, while the closed view shows the design and portability."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "accessory",
+    "image_id": "df4d61f1d6a84c36",
+    "image_src": "images/6150182374_f0923ac4b0_o.jpg",
+    "image_content": [
+      "Clothing",
+      "Hat"
+    ],
+    "question": "How many black hats are there in the image?",
+    "gt_answer": "There are five black hats in the image.",
+    "model_answer": "There are five black hats in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "accessory",
+    "image_id": "d0f1f4d19520388a",
+    "image_src": "images/14424649263_69118d3a3b_o.jpg",
+    "image_content": [
+      "Watch"
+    ],
+    "question": "Describe how the two watches are placed.",
+    "gt_answer": "There are two watches side by side in the photo. The black one is placed on top of and to the left of the red one.",
+    "model_answer": "The image shows two Garmin watches placed on a flat surface. The watch on the left is a black sports watch with a black strap. It is positioned upright, with the face visible, displaying a map or route on its screen. The watch on the right is a smaller watch with a red woven strap. It is lying on its side, partially underneath the black watch, with its face not visible. The placement suggests a comparison or display of the two different styles and features of Garmin watches."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "accessory",
+    "image_id": "e376560f2ca3fbe6",
+    "image_src": "images/7750080584_124d32aab3_o.jpg",
+    "image_content": [
+      "Footwear",
+      "Clothing"
+    ],
+    "question": "Is this photo taken indoors or outdoors?",
+    "gt_answer": "This photo shows a pair of green training shoes on a carpet, so this photo is taken indoors.",
+    "model_answer": "The photo appears to be taken indoors. The shoes are on a carpeted floor, which is typically found inside a building."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "accessory",
+    "image_id": "e070667656d27f6d",
+    "image_src": "images/6333054847_854b033191_o.jpg",
+    "image_content": [
+      "Man",
+      "Person",
+      "Clothing",
+      "Human hand",
+      "Human arm",
+      "Fashion accessory",
+      "Woman",
+      "Human body"
+    ],
+    "question": "Describe the details in this photo.",
+    "gt_answer": "In the photo, a woman's hand is holding a man's hand. The woman's hand is wearing a diamond wedding ring, while the man's hand is wearing a simple wedding band. It seems that the woman is in a white dress and the man is in a black suit, but only a part can be seen in this photo. The image is black and white, except the wedding ring and band. This photo is likely taken in a wedding.",
+    "model_answer": "The image is a black and white photograph focusing on two hands placed on a white lace fabric. \n\n- **Left Hand (Foreground):**\n  - The hand is adorned with two rings.\n    - One ring is on the ring finger and appears to be a diamond engagement ring with a prominent stone and a thin band.\n    - The other ring is on the middle finger and has a wider band with an orange or red stone in the center, possibly a sapphire or ruby.\n  - The nails are manicured with a clear or nude polish, and some of the nails have small decorative elements or rhinestones.\n\n- **Right Hand (Background):**\n  - This hand is placed over the left hand.\n  - The nails are short and natural-looking.\n  - The hand appears to be wearing a dark sleeve, suggesting a suit or formal attire.\n\n- **Background:**\n  - The hands are resting on a white fabric with lace detailing, which could be part of a dress or a decorative cloth.\n\nThe overall composition suggests a formal or significant occasion, possibly a wedding or engagement."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "accessory",
+    "image_id": "75ed7924c47f984d",
+    "image_src": "images/6209347220_846cc7f471_o.jpg",
+    "image_content": [
+      "Cowboy hat",
+      "Man",
+      "Human face",
+      "Clothing",
+      "Human nose",
+      "Fedora",
+      "Human head",
+      "Glasses",
+      "Beard",
+      "Goggles",
+      "Human mouth",
+      "Human body",
+      "Mammal",
+      "Sunglasses",
+      "Human hair"
+    ],
+    "question": "What can you see in the reflection from the sunglasses?",
+    "gt_answer": "A man wearing a top hat and a suit is wearing this pair of sunglasses. From the reflection in his sunglasses, I can vaguely see some people, but not the man himself.",
+    "model_answer": "The reflection in the sunglasses shows a crowd of people, suggesting that the man is in a public or social setting, possibly an event or gathering."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "electronic",
+    "image_id": "d26d6ba07ad072f6",
+    "image_src": "images/4654958099_df8364a87f_o.jpg",
+    "image_content": [
+      "Table"
+    ],
+    "question": "What is the color of the laptop?",
+    "gt_answer": "The color of the laptop is silver (or white). A black color sticker is on the laptop.",
+    "model_answer": "The laptop is silver."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "electronic",
+    "image_id": "45069d7de7100c0d",
+    "image_src": "images/6406526537_1c876dded4_o.jpg",
+    "image_content": [
+      "Computer mouse"
+    ],
+    "question": "What is playing on the monitor?",
+    "gt_answer": "There is no monitor in the image.",
+    "model_answer": "The image shows a white Apple Magic Mouse on a surface, but there's no monitor visible, so I can't tell what might be playing on one."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "electronic",
+    "image_id": "10dda8b9e1534f15",
+    "image_src": "images/4548634745_977535091a_o.jpg",
+    "image_content": [
+      "Ipod",
+      "Mobile phone",
+      "Human hand",
+      "Telephone"
+    ],
+    "question": "Which electronic device is larger?",
+    "gt_answer": "The iPod touch on the left is larger than the iPod nano on the right.",
+    "model_answer": "The larger electronic device in the image is the smartphone on the left. The smaller device on the right is an iPod."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "electronic",
+    "image_id": "b59436505aa102e8",
+    "image_src": "images/3352759027_94cb468a1f_o.jpg",
+    "image_content": [
+      "Person",
+      "Telephone",
+      "Human hand",
+      "Mobile phone"
+    ],
+    "question": "How many mobile phones are there in the image?",
+    "gt_answer": "There is one mobile phone in the image.",
+    "model_answer": "There is one mobile phone in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "electronic",
+    "image_id": "0f817e05eecad078",
+    "image_src": "images/47604332_c306b496b5_o.jpg",
+    "image_content": [
+      "Computer mouse"
+    ],
+    "question": "Is the mouse connected to a computer?",
+    "gt_answer": "No, the mouse is not connected to a computer.",
+    "model_answer": "No, the mouse is not connected to a computer in the image. The USB cable is detached and lying next to the mouse."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "electronic",
+    "image_id": "70a3d245181d6d88",
+    "image_src": "images/5393711070_4509c31205_o.jpg",
+    "image_content": [
+      "Mule"
+    ],
+    "question": "Where was the photo taken?",
+    "gt_answer": "The photo was taken outside with plants and mountains as surroundings.",
+    "model_answer": "The photo is an album cover for \"Greetings from Timbuktu\" by the band Timbuk 3. The image is staged and doesn't depict an actual location, but \"Timbuktu\" refers to the historical city in Mali, West Africa. The band used a donkey with a television on its back to create a surreal, artistic effect for the cover."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "electronic",
+    "image_id": "01a4b22028ed8133",
+    "image_src": "images/12673135324_0973fca7b2_o.jpg",
+    "image_content": [
+      "Television",
+      "Person"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "In this image, I see a book, a pen, and a television on a table. The TV screen shows a man wearing a tie and a suit speaking in a park.",
+    "model_answer": "The image shows a television screen displaying a scene from a program or documentary. On the screen, there is a man with gray hair, glasses, and a mustache, wearing a light-colored suit and a blue tie. He appears to be outdoors, with green foliage and a blurred background suggesting a garden or park setting.\n\nIn the upper left corner of the screen, there is a graphic overlay with text. It reads \"Jan. 2001\" in white letters on a yellow and blue circular design, and below that, \"5.05 m\" in white letters on a blue background. This likely indicates a date and a measurement, possibly related to a weather or environmental report.\n\nThe television is an LG brand, and it is placed on a wooden surface. In front of the TV, there is an open notebook with a pen resting on it. The notebook appears to have some sketches or notes, though the details are not clear. The setting suggests a casual or home environment, possibly someone watching the TV while taking notes."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "electronic",
+    "image_id": "ea32242f60eefff4",
+    "image_src": "images/1172644431_3dabdd34b5_o.jpg",
+    "image_content": [
+      "Laptop",
+      "Computer keyboard"
+    ],
+    "question": "Is this a Macbook or Windows laptop?",
+    "gt_answer": "This is a Macbook, as indicated by the presence of the Apple logo on the keyboard.",
+    "model_answer": "This is a Macbook, as indicated by the apple logo on the keyboard."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "furniture",
+    "image_id": "efab1896bde1ae53",
+    "image_src": "images/7818684444_d3de1dd27a_o.jpg",
+    "image_content": [
+      "Sofa bed",
+      "Loveseat",
+      "Studio couch",
+      "Bed",
+      "Pillow"
+    ],
+    "question": "What are the colors of the pillows from left to right?",
+    "gt_answer": "The colors of the pillows from left to right are white (or grey), yellow, and white (or grey).",
+    "model_answer": "The colors of the pillows from left to right are:\n\n1. Light blue with thin white stripes.\n2. Light yellow with a floral and decorative pattern.\n3. Light blue with thin white stripes."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "furniture",
+    "image_id": "cb1abb0fc94b341a",
+    "image_src": "images/2653797190_f42908d6e5_o.jpg",
+    "image_content": [
+      "Window",
+      "House",
+      "Sofa bed",
+      "Studio couch",
+      "Bed"
+    ],
+    "question": "What is the color of the chair in the image?",
+    "gt_answer": "There is no chair in the image.",
+    "model_answer": "The chair in the image is beige with a patterned design."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "furniture",
+    "image_id": "6c98114a44982486",
+    "image_src": "images/2236797328_6c02e4d416_o.jpg",
+    "image_content": [
+      "Pillow",
+      "Bed",
+      "Furniture",
+      "House",
+      "Building"
+    ],
+    "question": "Which pillow is closer to the camera?",
+    "gt_answer": "The pillow on the right side of the bed is closer to the camera.",
+    "model_answer": "The pillow on the right is closer to the camera."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "furniture",
+    "image_id": "61ef9eef568ab880",
+    "image_src": "images/9421545611_004f98acc2_o.jpg",
+    "image_content": [
+      "Coffee table",
+      "Furniture",
+      "Sofa bed",
+      "Table",
+      "Chair",
+      "House",
+      "Sports equipment",
+      "Window",
+      "Billiard table"
+    ],
+    "question": "How many chairs are there in the image?",
+    "gt_answer": "There are two chairs in the image.",
+    "model_answer": "There are three chairs in the image."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "furniture",
+    "image_id": "8263f3934588cd54",
+    "image_src": "images/8063845568_6b183760bc_o.jpg",
+    "image_content": [
+      "Pillow",
+      "Human arm",
+      "Human body"
+    ],
+    "question": "Which pillow is in front of the other pillows?",
+    "gt_answer": "There are three pillows. The gray pillow in the middle with the red \"paper\" handprint pattern is in front of the other pillows. The other two pillows are white and have a red \"scissors\" handprint pattern and a \"stone\" handprint pattern, respectively.",
+    "model_answer": "The gray pillow in the middle is in front of the other pillows."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "furniture",
+    "image_id": "78767a54758dcd79",
+    "image_src": "images/9536149248_661b279f89_o.jpg",
+    "image_content": [
+      "Table",
+      "Furniture",
+      "Chair",
+      "Couch",
+      "House",
+      "Kitchen & dining room table",
+      "Fireplace"
+    ],
+    "question": "What was the weather like when this photo was taken?",
+    "gt_answer": "When this photo was taken, it was already night and the sky was dark.",
+    "model_answer": "The photo shows the interior of a cozy cabin with wood and stone features, but it doesn't provide any direct information about the weather outside. The cabin looks warm and inviting, with a fireplace and comfortable seating, suggesting it might be used to escape cold or rainy weather, but the actual weather conditions when the photo was taken can't be determined from the image alone."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "furniture",
+    "image_id": "fdd6663c53007255",
+    "image_src": "images/3859505368_6e432fbae2_o.jpg",
+    "image_content": [
+      "Bed"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "In this image we can see two deck beds with pillows on them and carpet on the floor. The Beds are mainly in the blue color and the pillows are yellow with blue strips.",
+    "model_answer": "The image shows a set of three white metal bunk beds arranged in an L-shape. Each bunk bed has two levels, with the top bunk featuring a mattress and pillows, and the bottom bunk partially visible. The mattresses are covered with blue sheets that have a pattern of yellow flowers and green leaves. Each bed has two yellow pillows with a dark blue stripe around the edges.\n\nThe beds are positioned against a plain white wall, and the floor is made of red brick tiles. A small section of a woven rug is visible in the bottom left corner of the image. The overall setting appears to be a simple, functional bedroom, possibly designed for multiple occupants such as children or guests."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "furniture",
+    "image_id": "b6b1f6e7715d4f02",
+    "image_src": "images/990306359_60994704df_o.jpg",
+    "image_content": [
+      "Bathroom cabinet",
+      "Toilet paper",
+      "Bathroom accessory",
+      "Door",
+      "Toilet"
+    ],
+    "question": "Is the toilet paper used?",
+    "gt_answer": "The toilet paper has not been used because it was folded into a decorative shape.",
+    "model_answer": "Yes, the toilet paper appears to be partially used. The sheet is hanging over the edge of the holder, indicating that some of it has been pulled off."
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "indoor",
+    "image_id": "c0f90a125ff5ccf3",
+    "image_src": "images/2971924328_aeaf1258e0_o.jpg",
+    "image_content": [
+      "Book"
+    ],
+    "question": "What color are these books?",
+    "gt_answer": "These books are red and white.",
+    "model_answer": "The books in the image are primarily red and beige. The covers of \"The Colossus of Maroussi\" and \"Anson's Voyage Round the World\" are red with white text, while the travel books in the middle have beige spines with red and black text. The penguin logo on each cover is black."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "indoor",
+    "image_id": "9b133468e850a8f8",
+    "image_src": "images/4208064606_58b6907c83_o.jpg",
+    "image_content": [
+      "Tableware",
+      "Bowl",
+      "Vase",
+      "Flowerpot"
+    ],
+    "question": "What is in the vase?",
+    "gt_answer": "Nothing is in the vase.",
+    "model_answer": "The vase is empty."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "indoor",
+    "image_id": "8535beba7fa530b1",
+    "image_src": "images/9040237050_b0af7bbf73_o.jpg",
+    "image_content": [
+      "Vase"
+    ],
+    "question": "Which vase looks larger?",
+    "gt_answer": "The vase on the right appears larger. Both vases are white with blue and red flowers delicately painted on them.",
+    "model_answer": "The vase on the right appears larger because it's closer to the viewer, but both vases are actually the same size. The perspective makes the one on the right seem bigger."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "indoor",
+    "image_id": "9d56e36ffb80ecde",
+    "image_src": "images/4219489460_4447e9da03_o.jpg",
+    "image_content": [
+      "Tree",
+      "Teddy bear",
+      "Plant",
+      "Mammal",
+      "Christmas tree"
+    ],
+    "question": "How many teddy bears are on the stairs?",
+    "gt_answer": "There are six teddy bears on the stairs.",
+    "model_answer": "There are six teddy bears on the stairs."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "indoor",
+    "image_id": "2664ce031523e2f9",
+    "image_src": "images/9899405365_e2df3063b2_o.jpg",
+    "image_content": [
+      "Flower",
+      "Houseplant",
+      "Flowerpot",
+      "Table",
+      "Building"
+    ],
+    "question": "Which color flowers are on top, and which color flowers are on the bottom?",
+    "gt_answer": "The blue flowers are on top, and the white flowers are on the bottom.",
+    "model_answer": "The flowers on top are blue, and the flowers on the bottom are white."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "indoor",
+    "image_id": "58b8894b0151952e",
+    "image_src": "images/7014520149_78feda0bef_o.jpg",
+    "image_content": [
+      "Person",
+      "Chair",
+      "Window",
+      "Clothing",
+      "Table",
+      "Building",
+      "House",
+      "Furniture"
+    ],
+    "question": "What was the weather like when this photo was taken?",
+    "gt_answer": "When this photo was taken, it was already night and the sky was dark.",
+    "model_answer": "The photo doesn't provide direct information about the weather outside, as it's taken indoors. However, the lighting suggests it might be evening or a cloudy day, as the room is well-lit with artificial light."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "indoor",
+    "image_id": "5040c1ddd04d0415",
+    "image_src": "images/489474293_a1e7bea6bc_o.jpg",
+    "image_content": [
+      "Human arm",
+      "Human body",
+      "Infant bed",
+      "Human leg",
+      "Person",
+      "Human nose",
+      "Clothing",
+      "Furniture",
+      "Human ear",
+      "Human eye",
+      "Human face",
+      "Human mouth",
+      "Human head",
+      "Boy",
+      "Human hair",
+      "Animal",
+      "Mammal",
+      "Teddy bear"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "The image features a baby lying in a crib, which is placed in a room with a white background. The baby is wearing a diaper and is sleeping soundly. There are three stuffed animals hanging above the crib, providing a cozy and comforting atmosphere for the baby.",
+    "model_answer": "The image shows a baby lying in a crib, appearing to be asleep. The baby is dressed in a white onesie and is lying on their side with one arm bent and resting under their head. The crib is white and has a padded, quilted design. Above the baby, there are three plush toys hanging from the crib's overhead bar. The toys are animal figures: a dog, a bear, and a rabbit, each with a soft, cuddly appearance. The lighting in the image is soft, creating a calm and peaceful atmosphere. There is also a small, circular, mesh-like object attached to the side of the crib."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "indoor",
+    "image_id": "36a55efe7e823b7f",
+    "image_src": "images/9019477149_f7d04cdb65_o.jpg",
+    "image_content": [
+      "Book"
+    ],
+    "question": "What is the name of the book?",
+    "gt_answer": "The name of the book is \"Proverbial Philosophy.\"",
+    "model_answer": "The name of the book is \"Proverbial Philosophy.\""
+  },
+  {
+    "question_type": "attribute",
+    "question_topic": "appliance",
+    "image_id": "0b566984f99efd97",
+    "image_src": "images/4272595396_785d273725_o.jpg",
+    "image_content": [
+      "Fruit"
+    ],
+    "question": "What is the color of the pot?",
+    "gt_answer": "The color of the pot is silver, with red cherries inside.",
+    "model_answer": "The pot is silver in color."
+  },
+  {
+    "question_type": "adversarial",
+    "question_topic": "appliance",
+    "image_id": "0af4ba8fd2a7e628",
+    "image_src": "images/689823158_b0bff45e0f_o.jpg",
+    "image_content": [
+      "Bathroom accessory",
+      "Personal care",
+      "Sink",
+      "Tap"
+    ],
+    "question": "What is being washed in the sink?",
+    "gt_answer": "Nothing is being washed in the sink.",
+    "model_answer": "The sink appears to be empty. There's a bottle of Listerine and a toothbrush holder nearby, but nothing is being washed in the sink itself."
+  },
+  {
+    "question_type": "comparison",
+    "question_topic": "appliance",
+    "image_id": "daded832e3ae26b5",
+    "image_src": "images/8431126135_cd1cf303e7_o.jpg",
+    "image_content": [
+      "Kitchen appliance",
+      "Washing machine",
+      "Refrigerator"
+    ],
+    "question": "Which washing machine is taller?",
+    "gt_answer": "The right washing machine with the top load design is taller. Both are white in color.",
+    "model_answer": "The washing machine on the right is taller."
+  },
+  {
+    "question_type": "counting",
+    "question_topic": "appliance",
+    "image_id": "2eb806ea6284ca7a",
+    "image_src": "images/6599551311_4afa756cf7_o.jpg",
+    "image_content": [
+      "Turkey",
+      "Bird",
+      "Animal",
+      "Baked goods"
+    ],
+    "question": "How many chickens are cooked?",
+    "gt_answer": "There is one cooked chicken in the image.",
+    "model_answer": "One chicken is cooked."
+  },
+  {
+    "question_type": "relation",
+    "question_topic": "appliance",
+    "image_id": "1b6620d950202924",
+    "image_src": "images/58465322_592ff01d31_o.jpg",
+    "image_content": [
+      "Toilet paper",
+      "Bathroom accessory"
+    ],
+    "question": "What is placed on the tissue paper roll?",
+    "gt_answer": "A screwdriver is placed on the tissue paper roll.",
+    "model_answer": "A small bottle is placed on the tissue paper roll."
+  },
+  {
+    "question_type": "environment",
+    "question_topic": "appliance",
+    "image_id": "3692c7b2c4697ed9",
+    "image_src": "images/16269340471_154a27d9df_o.jpg",
+    "image_content": [
+      "Countertop",
+      "Tap",
+      "Kitchen appliance",
+      "Window",
+      "Oven",
+      "House",
+      "Microwave oven",
+      "Cabinetry",
+      "Home appliance",
+      "Plumbing fixture",
+      "Sink"
+    ],
+    "question": "What time was the photo taken?",
+    "gt_answer": "The photo was taken at daytime.",
+    "model_answer": "The photo doesn't provide a clear indication of the exact time it was taken. However, based on the natural light coming through the window, it appears to be daytime. The brightness suggests it could be morning or afternoon, but the specific time cannot be determined from the image alone."
+  },
+  {
+    "question_type": "holistic",
+    "question_topic": "appliance",
+    "image_id": "54568036521c53bd",
+    "image_src": "images/3045172470_2e407f3602_o.jpg",
+    "image_content": [
+      "Food"
+    ],
+    "question": "Describe the image in detail.",
+    "gt_answer": "In this image, I can see food items (likely Baozi or buns) on papers and a tong kept on a metal stand in an oven and I can see steam on the glass. There are nine of them, arranged into a 3 x 3 grid.",
+    "model_answer": "The image shows a metal steamer tray with several steamed buns inside. The buns are round and have a smooth, slightly shiny surface, indicating they are freshly steamed. They are placed on small pieces of parchment paper, which helps prevent sticking. The tray has perforations, allowing steam to circulate evenly. There is a metal spatula resting on the tray, likely used for handling the buns. The interior of the steamer appears slightly worn, with some residue or stains visible on the metal surfaces. The overall setting suggests a professional or commercial kitchen environment."
+  },
+  {
+    "question_type": "other",
+    "question_topic": "appliance",
+    "image_id": "cabbf79c0a4e40e6",
+    "image_src": "images/5164137805_a2499e3ca9_o.jpg",
+    "image_content": [
+      "Bathroom accessory",
+      "Washing machine",
+      "Drawer",
+      "Furniture",
+      "Bathroom cabinet",
+      "Cabinetry",
+      "Sink",
+      "Plumbing fixture"
+    ],
+    "question": "What is shown in the mirror?",
+    "gt_answer": "The mirrow shows the reflection of the washing machine.",
+    "model_answer": "The mirror in the image reflects part of the washing machine and dryer stack. Specifically, it shows the upper section of the washing machine, including the control panel and the circular door with its transparent window. The reflection provides a different perspective of the appliances, highlighting their placement and design within the room. The mirror also captures part of the surrounding area, including the wall and some of the cabinetry, giving a sense of the room's layout and the positioning of the appliances relative to other elements in the space."
+  }
+]

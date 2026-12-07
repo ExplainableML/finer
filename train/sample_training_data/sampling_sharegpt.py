@@ -33,9 +33,9 @@ from pathlib import Path
 import pyarrow.parquet as pq
 
 # ====== DEFAULT PATHS (edit if needed) ======
-IMAGES_DIR = Path("/dss/dssmcmlfs01/pn39yu/pn39yu-dss-0000/datasets/pixmo/images")
-PARQUET_DIR  = Path("/dss/dssmcmlfs01/pn39yu/pn39yu-dss-0000/datasets/pixmo/annotations/parquet")
-OUT_JSONL   = Path("/p/scratch/taco-vlm/datasets/pixmo/jsonl/dpo_selected.jsonl")
+IMAGES_DIR  = Path("datasets/pixmo/images")
+PARQUET_DIR = Path("datasets/pixmo/annotations/parquet")
+OUT_JSONL   = Path("datasets/pixmo/jsonl/dpo_selected.jsonl")
 
 # Column names per QA type
 QA_MAP = {
