@@ -7,6 +7,7 @@
 **Authors:** [Rui Xiao](https://www.eml-munich.de/people/rui-xiao), [Sanghwan Kim](https://kim-sanghwan.github.io/), [Yongqin Xian](https://xianyongqin.github.io/), [Zeynep Akata](https://www.eml-munich.de/people/zeynep-akata), [Stephan Alaniz](https://www.telecom-paris.fr/)
 
 ## News
+- **[2026-12-01]** 💡 Checkout [VERVE](https://github.com/ExplainableML/verve), where we mitigate the perception-hallucination trade-off in high-res. VERVE models achieve even stronger hallucination robustness than FINER-Tuning!
 - **[2026-04-08]** 🎉 Our paper was accepted to **CVPR 2026** as an **Oral Presentation**.
 
 
